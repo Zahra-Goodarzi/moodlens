@@ -1,0 +1,6 @@
+# We don't want Docker to copy unnecessary things into our image.
+
+.venv
+__pycache__
+.git
+.env
